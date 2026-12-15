@@ -1,0 +1,477 @@
+{
+  "source_size": [
+    2172,
+    724
+  ],
+  "components": [
+    {
+      "id": "outer-shell",
+      "file": "components/outer-shell.png",
+      "size": [
+        284,
+        383
+      ],
+      "source_rect": [
+        6,
+        27,
+        286,
+        386
+      ],
+      "trim_offset": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "housing",
+      "file": "components/housing.png",
+      "size": [
+        268,
+        381
+      ],
+      "source_rect": [
+        292,
+        27,
+        268,
+        381
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pcb",
+      "file": "components/pcb.png",
+      "size": [
+        209,
+        308
+      ],
+      "source_rect": [
+        560,
+        62,
+        220,
+        309
+      ],
+      "trim_offset": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "driver-magnet",
+      "file": "components/driver-magnet.png",
+      "size": [
+        225,
+        288
+      ],
+      "source_rect": [
+        780,
+        71,
+        226,
+        291
+      ],
+      "trim_offset": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "voice-coil",
+      "file": "components/voice-coil.png",
+      "size": [
+        150,
+        189
+      ],
+      "source_rect": [
+        1006,
+        116,
+        150,
+        193
+      ],
+      "trim_offset": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "diaphragm",
+      "file": "components/diaphragm.png",
+      "size": [
+        216,
+        297
+      ],
+      "source_rect": [
+        1156,
+        67,
+        216,
+        297
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mounting-ring",
+      "file": "components/mounting-ring.png",
+      "size": [
+        188,
+        304
+      ],
+      "source_rect": [
+        1372,
+        61,
+        188,
+        306
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "grille",
+      "file": "components/grille.png",
+      "size": [
+        172,
+        305
+      ],
+      "source_rect": [
+        1560,
+        62,
+        172,
+        306
+      ],
+      "trim_offset": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "acoustic-foam",
+      "file": "components/acoustic-foam.png",
+      "size": [
+        188,
+        309
+      ],
+      "source_rect": [
+        1732,
+        62,
+        188,
+        311
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "ear-cushion",
+      "file": "components/ear-cushion.png",
+      "size": [
+        252,
+        387
+      ],
+      "source_rect": [
+        1920,
+        26,
+        252,
+        388
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "headband",
+      "file": "components/headband.png",
+      "size": [
+        559,
+        286
+      ],
+      "source_rect": [
+        11,
+        418,
+        561,
+        288
+      ],
+      "trim_offset": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "headband-cover",
+      "file": "components/headband-cover.png",
+      "size": [
+        230,
+        252
+      ],
+      "source_rect": [
+        572,
+        434,
+        233,
+        254
+      ],
+      "trim_offset": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "adjustment-slider",
+      "file": "components/adjustment-slider.png",
+      "size": [
+        111,
+        248
+      ],
+      "source_rect": [
+        838,
+        441,
+        111,
+        252
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "hinge",
+      "file": "components/hinge.png",
+      "size": [
+        99,
+        123
+      ],
+      "source_rect": [
+        973,
+        452,
+        100,
+        123
+      ],
+      "trim_offset": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "ribbon-cable",
+      "file": "components/ribbon-cable.png",
+      "size": [
+        91,
+        234
+      ],
+      "source_rect": [
+        1145,
+        450,
+        91,
+        236
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "battery",
+      "file": "components/battery.png",
+      "size": [
+        203,
+        194
+      ],
+      "source_rect": [
+        1251,
+        485,
+        203,
+        195
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "power-button",
+      "file": "components/power-button.png",
+      "size": [
+        65,
+        55
+      ],
+      "source_rect": [
+        1465,
+        484,
+        67,
+        55
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "volume-down",
+      "file": "components/volume-down.png",
+      "size": [
+        63,
+        51
+      ],
+      "source_rect": [
+        1543,
+        484,
+        66,
+        51
+      ],
+      "trim_offset": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "volume-up",
+      "file": "components/volume-up.png",
+      "size": [
+        61,
+        50
+      ],
+      "source_rect": [
+        1620,
+        485,
+        64,
+        52
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "bluetooth-button",
+      "file": "components/bluetooth-button.png",
+      "size": [
+        64,
+        50
+      ],
+      "source_rect": [
+        1691,
+        485,
+        65,
+        52
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "usb-c-port",
+      "file": "components/usb-c-port.png",
+      "size": [
+        67,
+        35
+      ],
+      "source_rect": [
+        1760,
+        488,
+        69,
+        38
+      ],
+      "trim_offset": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "foam-strip",
+      "file": "components/foam-strip.png",
+      "size": [
+        119,
+        260
+      ],
+      "source_rect": [
+        1844,
+        445,
+        119,
+        263
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "mesh-ring",
+      "file": "components/mesh-ring.png",
+      "size": [
+        186,
+        263
+      ],
+      "source_rect": [
+        1969,
+        440,
+        187,
+        265
+      ],
+      "trim_offset": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "screw-01",
+      "file": "components/screw-01.png",
+      "size": [
+        32,
+        66
+      ],
+      "source_rect": [
+        990,
+        592,
+        34,
+        68
+      ],
+      "trim_offset": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "screw-02",
+      "file": "components/screw-02.png",
+      "size": [
+        27,
+        53
+      ],
+      "source_rect": [
+        1041,
+        608,
+        27,
+        54
+      ],
+      "trim_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "screw-03",
+      "file": "components/screw-03.png",
+      "size": [
+        25,
+        38
+      ],
+      "source_rect": [
+        1082,
+        621,
+        25,
+        39
+      ],
+      "trim_offset": [
+        0,
+        1
+      ]
+    }
+  ],
+  "note": "Native crops; source_rect is x,y,width,height. No validated assembled transforms."
+}

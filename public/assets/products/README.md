@@ -1,0 +1,1 @@
+Four isolated colourways on equal 724 × 724 transparent canvases. Native pixels retained; no upscaling. Small disconnected alpha fragments removed. AI-generated geometry is closely matched, not pixel-identical. Inspect edges before production. Original sheet preserved.

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "outer-shell",
+    "removed_pixels": 75,
+    "size": [
+      284,
+      383
+    ]
+  },
+  {
+    "id": "housing",
+    "removed_pixels": 36,
+    "size": [
+      268,
+      381
+    ]
+  },
+  {
+    "id": "pcb",
+    "removed_pixels": 66,
+    "size": [
+      209,
+      308
+    ]
+  },
+  {
+    "id": "driver-magnet",
+    "removed_pixels": 88,
+    "size": [
+      225,
+      288
+    ]
+  },
+  {
+    "id": "voice-coil",
+    "removed_pixels": 83,
+    "size": [
+      150,
+      189
+    ]
+  },
+  {
+    "id": "diaphragm",
+    "removed_pixels": 50,
+    "size": [
+      216,
+      297
+    ]
+  },
+  {
+    "id": "mounting-ring",
+    "removed_pixels": 95,
+    "size": [
+      188,
+      304
+    ]
+  },
+  {
+    "id": "grille",
+    "removed_pixels": 127,
+    "size": [
+      172,
+      305
+    ]
+  },
+  {
+    "id": "acoustic-foam",
+    "removed_pixels": 64,
+    "size": [
+      188,
+      309
+    ]
+  },
+  {
+    "id": "ear-cushion",
+    "removed_pixels": 69,
+    "size": [
+      252,
+      387
+    ]
+  },
+  {
+    "id": "headband",
+    "removed_pixels": 133,
+    "size": [
+      559,
+      286
+    ]
+  },
+  {
+    "id": "headband-cover",
+    "removed_pixels": 429,
+    "size": [
+      230,
+      252
+    ]
+  },
+  {
+    "id": "adjustment-slider",
+    "removed_pixels": 60,
+    "size": [
+      111,
+      248
+    ]
+  },
+  {
+    "id": "hinge",
+    "removed_pixels": 17,
+    "size": [
+      99,
+      123
+    ]
+  },
+  {
+    "id": "ribbon-cable",
+    "removed_pixels": 79,
+    "size": [
+      91,
+      234
+    ]
+  },
+  {
+    "id": "battery",
+    "removed_pixels": 99,
+    "size": [
+      203,
+      194
+    ]
+  },
+  {
+    "id": "power-button",
+    "removed_pixels": 9,
+    "size": [
+      65,
+      55
+    ]
+  },
+  {
+    "id": "volume-down",
+    "removed_pixels": 11,
+    "size": [
+      63,
+      51
+    ]
+  },
+  {
+    "id": "volume-up",
+    "removed_pixels": 24,
+    "size": [
+      61,
+      50
+    ]
+  },
+  {
+    "id": "bluetooth-button",
+    "removed_pixels": 6,
+    "size": [
+      64,
+      50
+    ]
+  },
+  {
+    "id": "usb-c-port",
+    "removed_pixels": 38,
+    "size": [
+      67,
+      35
+    ]
+  },
+  {
+    "id": "foam-strip",
+    "removed_pixels": 115,
+    "size": [
+      119,
+      260
+    ]
+  },
+  {
+    "id": "mesh-ring",
+    "removed_pixels": 70,
+    "size": [
+      186,
+      263
+    ]
+  },
+  {
+    "id": "screw-01",
+    "removed_pixels": 20,
+    "size": [
+      32,
+      66
+    ]
+  },
+  {
+    "id": "screw-02",
+    "removed_pixels": 7,
+    "size": [
+      27,
+      53
+    ]
+  },
+  {
+    "id": "screw-03",
+    "removed_pixels": 4,
+    "size": [
+      25,
+      38
+    ]
+  }
+]

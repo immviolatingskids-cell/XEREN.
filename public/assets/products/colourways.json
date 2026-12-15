@@ -1,0 +1,38 @@
+[
+  {
+    "name": "moss",
+    "png": "a50s-moss.png",
+    "webp": "a50s-moss.webp",
+    "canvas": [
+      724,
+      724
+    ]
+  },
+  {
+    "name": "obsidian",
+    "png": "a50s-obsidian.png",
+    "webp": "a50s-obsidian.webp",
+    "canvas": [
+      724,
+      724
+    ]
+  },
+  {
+    "name": "chalk",
+    "png": "a50s-chalk.png",
+    "webp": "a50s-chalk.webp",
+    "canvas": [
+      724,
+      724
+    ]
+  },
+  {
+    "name": "glacier",
+    "png": "a50s-glacier.png",
+    "webp": "a50s-glacier.webp",
+    "canvas": [
+      724,
+      724
+    ]
+  }
+]
